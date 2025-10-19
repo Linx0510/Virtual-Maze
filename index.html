@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="website icon" type="svg"
+    href="photos/Logo.svg">
+    <title>Virtual Maze</title>
+    <link rel="stylesheet" href="Mainpage.css">
+    <script src="MainPage.js"></script>
+</head>
+<body>
+    <section class="Block1">
+
+        <header>
+
+            <div class="nav-1">
+                <a href="index.html">
+                    <div class="vm-virtual-maze">
+                        <p><span class="nav-1-span">VM</span>|Virtual Maze</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="nav-2">
+                <ul>
+                    <li><a href="Historypage.html">ИСТОРИЯ</a></li>
+                    <li><a href="Servicepage.html">УСЛУГИ</a></li>
+                    <li><a href="GigiPage.html">GIGI</a></li>
+                    <li><a href="Contacts.html">КОНТАКТЫ</a></li>
+                </ul>
+            </div>
+
+        </header>
+
+        <article class="mainblock-1">
+
+            <div class="textblock-1">
+
+                <div class="maintextblock-1">
+                    <p>Откройте мир знаний:
+                        <br/>
+                       Библиотека Будущего ждет вас! 
+                    </p>
+                </div>
+                
+                <div class="justtextblock-1">
+                    <p>Запишитесь сейчас и станьте частью сообщества, где каждый день приносит новые открытия и идеи!</p>
+                </div>
+
+            </div>
+
+            <div class="buttons">
+
+                <div class="button-ver-1" data-target="block7">
+                    <div class="button-ver-1-text">ЗАПИСАТЬСЯ<img src="photos/MainPage/ikon.svg" alt="иконка"  class="ikon"/>
+                    </div>
+                    
+                </div>
+
+                <div class="button-ver-1" data-target="block2">
+                  <div class="button-ver-1-text">СМОТРЕТЬ <img src="photos/MainPage/ikon.svg" alt="иконка"  class="ikon"/></div>
+              </div>
+
+              <script>
+                 const buttons = document.querySelectorAll('.button-ver-1');
+
+                 buttons.forEach(button => {
+                     button.addEventListener('click', function() {
+                         const targetId = this.getAttribute('data-target');
+                         const targetBlock = document.getElementById(targetId);
+                         targetBlock.scrollIntoView({ behavior: 'smooth' });
+                       });
+                   });
+              </script>
+               
+            </div>
+
+        </article>
+
+    </section>
+    
+    <section class="Block2" id="block2">
+
+        <img class="ikonbooks" src="photos/MainPage/ikonbooks0.svg"/>
+
+        <div class="textblockmission">
+            <p>Наша миссия - создать пространство, где знания доступны каждому. Мы стремимся к
+                инклюзивнЫМ инновациям, предлагая уникальные ресурсы и программы для
+                всех возрастов.
+            </p>
+        </div>
+        
+    </section>
+    
+    <section class="Block3">
+
+        <div class="textBlock-3">
+            <p>Virtual Maze— это не просто место для хранения книг. Это инновационное
+                пространство, где существуют:
+            </p>
+        </div>
+
+        <article class="mainBlock-3">
+
+            <div class="character-1 characters" >
+                <p class="textmainBlock-3">ТЕХНОЛОГИИ</p>
+            </div>
+
+            <div class="character-2 characters" >
+                <p  class="textmainBlock-3">КОММУНИКАЦИИ</p>
+            </div>
+
+            <div class="character-3 characters" >
+                <p  class="textmainBlock-3">ЦИФРОВОЙ ПОМОЩНИК</p>
+            </div>
+            
+        </article>
+
+    </section>
+    
+    <section class="Block4">
+
+        <div class="imgblock-4">
+            <img class="historyimg" src="photos/MainPage/historyimg0.png" />
+        </div>
+
+        <article class="mainblock-4">
+            
+            <div class="textblock-4">
+
+                <div class="maintextblock-4">
+                    <p>КАК МЫ СТАЛИ БИБЛИОТЕКОЙ 
+                        <br/> БУДУЩЕГО | Virtual Maze
+                    </p>
+                </div>
+
+                <div class="justtextblock-4">
+                    <p class="justtextblock-4-p">
+                        Наша история началась с осознания, что традиционные библиотеки
+                        нуждаются в обновлении. Мы провели исследование потребностей
+                        сообщества и начали внедрять современные технологии. С каждым
+                        шагом мы становились ближе к созданию пространства, где знания
+                        доступны каждому, а взаимодействие становится более динамичным.
+                    </p>
+                </div>
+
+            </div>
+
+            <a href="Historypage.html" class="button-ver-2">
+
+                <div class="button-ver-2-text" data-target="HistoryPage.html">
+                    ЧИТАТЬ ДАЛЬШЕ <img src="photos/MainPage/ikon-ver-2.svg" alt="иконка"  class="ikon"/>
+                </div>
+
+            </a>
+
+        </article>
+
+    </section>
+
+    <section class="block-5">
+
+        <div class="mainblock-5">
+  
+          <div class="servicesblocks">
+  
+              <div class="services1">
+                  <div class="maintextservices">
+                      Интерактивные 
+                      <br/>зоны
+                  </div>
+              </div>
+  
+              <div class="services2">
+                  <div class="maintextservices">
+                      Инновационные 
+                      <br/>Решения
+                  </div>
+              </div>
+  
+              <div class="services3">
+                  <div class="maintextservices">
+                      Кросс- 
+                      <br/>Платформенные
+                      <br/>Решения
+                  </div>
+              </div>
+  
+          </div>
+  
+          <div class="buttonser">
+  
+             <a href="Servicepage.html" class="button-ver-2">
+               <div class="button-ver-2-text">СМОТРЕТЬ ЕЩЁ <img src="photos/MainPage/ikon-ver-2.svg" alt="иконка"  class="ikon"/></div>
+            </a>
+  
+          </div>
+  
+        </div>
+  
+      </section>
+  </body>
+
+    <section class="block-6">
+
+        <article class="mainblock-6">
+
+            <div class="block-6-text">
+
+                <div class="maintextblock-6">
+                   <p >ВАШ ПЕРСОНАЛЬНЫЙ ПОМОЩНИК</p>
+                </div>
+      
+                <div class="gigitextblock-6">
+                   <p>GIGI</p>
+                </div>
+      
+                <div class="justtextblock-6">
+                    <p>Знакомьтесь с нашим цифровым помощником — вашим 
+                       незаменимым помощником в мире знаний! Он поможет вам 
+                       найти нужные книги, порекомендует мероприятия и ответит
+                       на все ваши вопросы. Ваши знания — в ваших руках!
+                    </p>
+                </div>
+
+            </div>
+
+            <a href="GigiPage.html" class="button-ver-2">
+
+                <div class="button-ver-2-text">ПЕРЕЙТИ В ЧАТ <img src="photos/MainPage/ikon-ver-2.svg" alt="иконка"  class="ikon"/></div>
+                  
+               </div>
+
+            </a>
+
+        </article> 
+       
+       <div class="block-6-gigi">
+         <img src="photos/MainPage/block6gigiimg.svg" alt="error">
+       </div>
+
+    </section>
+
+    <section class="block-7" id="block7">
+    
+        <form>
+
+            <p class="maintextblock7">Заполняй форму и  присоединяйся к нам</p>
+
+            <div class="inputsblock7">
+
+                <div class="input">
+                    <label>Электронная Почта</label>
+                    <input type="email" name="email" class="input1" placeholder="IvanovIvan@gmail.com"required>
+                </div>
+               
+                <div class="input">
+                    <label>Телефон</label>
+                    <input type="tel"  name="telephone" class="input1"  placeholder="8-999-888-77-66" required>
+                </div>
+               
+                <div class="input">
+                    <label>Имя и Фамилия</label>
+                    <input  type="text" name="name" class="input1" placeholder="Иван" required autofocus>
+                </div> 
+
+                <div class="checkbox">
+                    <label class="checkbox">
+                        <input type="checkbox"  name="agreement" required>
+                        Я даю согласие на обработку персональных данных
+                    </label>
+                </div>
+           
+            </div>
+
+           <div class="justtextblock7">
+              <button  class="button-ver-7" type="submit" >
+                  <p class="button-ver-7-text">ОТПРАВИТЬ</p>
+                   <div ikon-ver-2>
+                      <img src="photos/MainPage/ikon-ver-2.svg" />
+                   </div>     
+               </button>
+
+           </div>
+        
+        </form>
+        
+    </section>
+
+    <section class="downside">
+        <section class="basement">
+
+            <div class="columnfon">
+               <p>библиотека 
+                <br/>будущего</p>
+            </div>
+
+            <div class="column1">
+                <div class="nav-1">
+        
+                    <div class="vm-virtual-maze">
+                        <p><span class="nav-1-span">VM</span>|Virtual Maze</p>
+                    </div>
+    
+                </div>
+                <div class="app">
+                    <p class="justtext">Наше приложение</p>
+                    <img  class="imgapp" src="photos/app50.svg" alt="">
+                </div>
+            </div>
+
+            <div class="column23">
+                <p class="maintext"><a href="index.html">ГЛАВНАЯ</a></p>
+                <p class="justtext"><a href="Historypage.html">ИСТОРИЯ</a></p>
+                <p class="justtext"><a href="Servicepage.html">УСЛУГИ</a></p>
+                <p class="justtext"><a href="GigiPage.html">GIGI</a></p>
+                <p class="justtext"><a href="Contacts.html">КОНТАКТЫ</a></p>
+            </div>
+
+            <div class="column23">
+                <p class="maintext">КОНТАКТЫ</p>
+                <p class="justtext">По любым вопросам:</p>
+                <p class="justtext">info@VIRTUALMAZE.ru</p>
+                <p class="justtext">8 (987) 872 19 68</p>
+            </div>
+        </section>
+        
+        <footer class="footer">
+
+            <div class="column2footer">
+                    <p class="maintextc2f">©2024 «Virtual maze»</p>
+            </div>
+            
+        
+            </div>
+        </footer>
+
+    </section>
+   
+</body>
+</html>
