@@ -1,0 +1,145 @@
+
+.block-5 {
+    padding: 30px 0px 30px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    align-items: flex-end;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 100%;
+    height: auto;
+    position: relative;
+    background-image: url(photos/MainPage/fonblock-5.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.mainblock-5{
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    align-items: flex-end;
+    padding-right: 170px;
+}
+
+.servicesblocks {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: flex-start;
+    justify-content: center;
+    align-self: stretch;
+    flex-shrink: 0;
+    position: relative;
+}
+.services1 {
+    background-image: url(photos/MainPage/services.svg); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 290px;
+    height: 226px;
+    position: relative;
+    padding-left: 15px;
+    padding-right: 15px;
+    transition: background-image 0.3s ease; 
+}
+
+.services1:hover {
+    background-image: url(photos/MainPage/Service-1\ \(1\).png);
+}
+
+.services2 {
+    background-image: url(photos/MainPage/services.svg); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 290px;
+    height: 226px;
+    position: relative;
+    padding-left: 15px;
+    padding-right: 15px;
+    transition: background-image 0.3s ease; 
+}
+
+.services2:hover {
+    background-image: url(photos/MainPage/Service-2.png);
+}
+
+.services3 {
+    background-image: url(photos/MainPage/services.svg); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 290px;
+    height: 226px;
+    position: relative;
+    padding-left: 15px;
+    padding-right: 15px;
+    transition: background-image 0.3s ease; 
+}
+
+.services3:hover {
+    background-image: url(photos/MainPage/Service-3\ \(1\).png);
+}
+
+.maintextservices {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    align-self: stretch;
+    flex-shrink: 0;
+    position: relative;
+    color: #eaf2fb;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 400;
+    margin: 0;
+    opacity: 0; 
+    transition: opacity 0.3s ease; 
+}
+
+.services13:hover .maintextservices {
+    opacity: 1; 
+}
+
+
+
+
+.button-ver-2 {
+    background: #133153;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    width: 217px;
+    height: 50px;
+    position: relative;
+    box-shadow: 0px 4px 10px 0px rgba(129, 175, 228, 1);
+    overflow: hidden;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    overflow: hidden;
+}

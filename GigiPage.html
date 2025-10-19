@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="website icon" type="svg"
+    href="photos/Logo.svg">
+    <title>Virtual Maze-GIGI</title>
+    <link rel="stylesheet" href="GigiPage.css">
+</head>
+<body>
+
+    <section class="Block1">
+
+        <header>
+
+            <div class="nav-1">
+                <a href="MainPage.html">
+                    <div class="vm-virtual-maze">
+                        <p><span class="nav-1-span">VM</span>|Virtual Maze</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="nav-2">
+                <ul>
+                    <li><a href="Historypage.html">ИСТОРИЯ</a></li>
+                    <li><a href="Servicepage.html">УСЛУГИ</a></li>
+                    <li><a href="GigiPage.html">GIGI</a></li>
+                    <li><a href="Contacts.html">КОНТАКТЫ</a></li>
+                </ul>
+            </div>
+
+        </header>
+
+        <article class="mainblock-1">
+
+            <div class="maintextblock-1">
+                <p class="maintextblock-1">ВЫБЕРИ ВОПРОС GIGI ОТВЕТИТ</p>
+            </div>
+                
+            <div class="imgblock-1">
+                <img src="photos/GigiPage/gigi.svg" alt="Цифровой помощник">
+            </div>
+
+        </article>
+
+    </section>
+
+    <div id="chat"></div>
+
+    <script>
+        const questions = [
+            "Где можно просмотреть каталог книг?",
+            "Где можно зарезервировать место для коворкинга?",
+            "Как заказать книгу?",
+            "Кто ты?"
+        ];
+    
+        const answers = [
+            "Конечно! Вы можете просмотреть каталог книг в нашем приложении. Однако доступ к приложению осуществляется только по специальной ссылке-приглашению. Чтобы получить эту ссылку, пожалуйста, перейдите на главную страницу нашего сайта и заполните форму запроса. Мы с радостью отправим вам приглашение, чтобы вы могли наслаждаться всеми возможностями нашего каталога! Если у вас возникнут дополнительные вопросы, не стесняйтесь обращаться.",
+            "Конечно! Вы можете зарезервировать место для коворкинга в нашем приложении. Однако доступ к приложению осуществляется только по специальной ссылке-приглашению. Чтобы получить эту ссылку, пожалуйста, перейдите на главную страницу нашего сайта и заполните форму запроса. Мы с радостью отправим вам приглашение, чтобы вы могли наслаждаться всеми возможностями нашего каталога! Если у вас возникнут дополнительные вопросы, не стесняйтесь обращаться.",
+            "Конечно! Вы можете заказать книгу в нашем приложении. Однако доступ к приложению осуществляется только по специальной ссылке-приглашению. Чтобы получить эту ссылку, пожалуйста, перейдите на главную страницу нашего сайта и заполните форму запроса. Мы с радостью отправим вам приглашение, чтобы вы могли наслаждаться всеми возможностями нашего каталога! Если у вас возникнут дополнительные вопросы, не стесняйтесь обращаться.",
+            "Привет! Я — GIGI, ваш цифровой помощник в библиотеке будущего. Я здесь, чтобы сделать ваше взаимодействие с нашей библиотекой максимально удобным и приятным."
+        ];
+    
+        const chatContainer = document.getElementById('chat');
+    
+        // Функция для отображения вопросов
+        function displayQuestions() {
+            questions.forEach((question, index) => {
+                const questionDiv = document.createElement('div');
+                questionDiv.className = 'message question';
+                questionDiv.textContent = question;
+                questionDiv.onclick = () => showAnswer(index);
+                chatContainer.appendChild(questionDiv);
+            });
+        }
+    
+     // Функция для отображения ответа
+     function showAnswer(index) {
+            // Проверяем, есть ли уже ответ
+            const existingAnswer = document.querySelector(`.answer[data-index="${index}"]`);
+            if (!existingAnswer) {
+                // Создаем новый div для ответа
+                const answerDiv = document.createElement('div');
+                answerDiv.className = 'message answer';
+                answerDiv.setAttribute('data-index', index); // Устанавливаем атрибут для идентификации
+                answerDiv.textContent = answers[index];
+    
+                // Добавляем ответ в контейнер
+                chatContainer.appendChild(answerDiv);
+    
+                // Удаляем вопрос и ответ из списка
+                questions.splice(index, 1);
+                answers.splice(index, 1);
+                // Скрываем вопрос и ответ из списка
+                questions[index].isHidden = true;
+    
+                // Обновляем отображение вопросов
+                displayQuestions();
+            }
+        }
+    
+        // Инициализация
+        displayQuestions();
+    </script>
+
+<section class="downside">
+    <section class="basement">
+
+        <div class="columnfon">
+           <p>библиотека 
+            <br/>будущего</p>
+        </div>
+
+        <div class="column1">
+            <div class="nav-1">
+    
+                <div class="vm-virtual-maze">
+                    <p><span class="nav-1-span">VM</span>|Virtual Maze</p>
+                </div>
+
+            </div>
+            <div class="app">
+                <p class="justtext">Наше приложение</p>
+                <img  class="imgapp" src="photos/app50.svg" alt="">
+            </div>
+        </div>
+
+        <div class="column23">
+            <p class="maintext"><a href="MainPage.htmls">ГЛАВНАЯ</a></p>
+            <p class="justtext"><a href="Historypage.html">ИСТОРИЯ</a></p>
+            <p class="justtext"><a href="Servicepage.html">УСЛУГИ</a></p>
+            <p class="justtext"><a href="GigiPage.html">GIGI</a></p>
+            <p class="justtext"><a href="Contacts.html">КОНТАКТЫ</a></p>
+        </div>
+
+        <div class="column23">
+            <p class="maintext">КОНТАКТЫ</p>
+            <p class="justtext">По любым вопросам:</p>
+            <p class="justtext">info@VIRTUALMAZE.ru</p>
+            <p class="justtext">8 (987) 872 19 68</p>
+        </div>
+    </section>
+    
+    <footer class="footer">
+
+        <div class="column2footer">
+                <p class="maintextc2f">©2024 «Virtual maze»</p>
+        </div>
+        
+    
+        </div>
+    </footer>
+
+</section>
+
+</body>
+</html>

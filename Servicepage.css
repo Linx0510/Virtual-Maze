@@ -1,0 +1,360 @@
+/*Bebas Neue*/
+@font-face {
+    font-family: 'Bebas';
+    src: url(Fonts/ofont.ru_Bebas\ Neue.ttf) format('truetype');
+}
+/*Yagiza*/
+@font-face {
+    font-family: 'Yagiza';
+    src: url(Fonts/YAGIZA__.TTF) format('truetype');
+}
+
+p {
+    margin: 0%;
+}
+
+body{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    position: relative;
+    gap: 60px;
+    margin: 0%;
+    background-color: #EAF2FB;
+    font-family: 'Bebas';
+}
+
+.Block1{
+    padding: 0px 0px 30px 0px;
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    align-items: flex-end;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    align-content: flex-end;
+    align-self: stretch;
+    flex-shrink: 0;
+    position: relative;
+    color: #EAF2FB;
+    width: 100%;
+    height: auto;
+}
+
+header{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    align-self: stretch;
+    font-size: 32px;
+    gap: 371px;
+    margin: 0px 170px;
+}
+
+.nav{
+    padding: 30px 0px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    position: relative;
+}
+
+a{
+    text-decoration: none;
+}
+
+.nav-1{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    position: relative;
+    color: #133153;
+    text-decoration: none;
+}
+
+p.a{
+    color: #133153;
+    text-decoration: none;
+   
+}
+
+.Logo{
+    color: #133153;
+    text-align: justify;
+    font-size: 32px;
+    font-weight: 400;
+    position: relative;
+}
+
+.nav-1-span{
+    color: #133153;
+    font-family: "Yagiza";
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.nav-2 {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    color: #133153;
+    text-align: left;
+    font-size: 32px;
+    font-weight: 400;
+    position: relative;
+}
+
+.nav-2 ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 50px;
+}
+   
+.nav-2 li {
+    margin: 32px 0px 32px 0px;
+}
+
+.nav-2 li a {
+    text-decoration: none;
+    font-weight: normal;
+    color: #133153;
+}
+   
+.mainblock-1 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    flex-shrink: 0;
+    margin: 0px 170px;
+}
+
+
+.maintextblock-1 {
+    flex-shrink: 0;
+    position: relative;
+    color: #133153;
+    text-align: justify;
+    font-size: 153px;
+    font-weight: 400;
+}
+
+
+.justtextblock-1 {
+    flex: 1;
+    color: #133153;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.column1{
+    flex-shrink: 0;
+    color: #EAF2FB;
+    font-size: 96px;
+    font-weight: 400;
+    margin-left: 170px;
+
+}
+
+.column2{
+    width: 459px;
+    flex-shrink: 0;  
+    color: #EAF2FB;
+    text-align: justify;
+    font-size: 24px;
+    font-weight: 400;
+    margin-right: 170px;
+}
+
+.service-1{
+    background: url(photos/ServicePage/Service-1.png) center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    width: 100%;
+    height: 515px;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.service-2{
+    background: url(photos/ServicePage/Service-2.png) center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    width: 100%;
+    height: 515px;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.service-3{
+    background: url(photos/ServicePage/Service-3.png) center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    width: 100%;
+    height: 515px;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.service-4{
+    background: url(photos/ServicePage/Service-4.png) center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    width: 100%;
+    height: 515px;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.service-5{
+    background: url(photos/ServicePage/Service-5.png) center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    width: 100%;
+    height: 515px;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+}
+li>a:hover{
+    text-decoration: underline;
+}   
+
+
+
+
+
+
+
+/*Пред Подвал  Информация о приюте*/
+.downside{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    background-color: #133153;
+}
+
+.basement{
+    height: auto;
+    width: auto;
+    display: flex;
+    padding: 30px 117px;
+    justify-content: space-between
+}
+
+.columnfon{
+    display: flex;
+    width: 544px;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    color: #1D487C;
+    font-size: 128px;
+    font-weight: 400;
+}
+
+.column-1{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: left;
+    padding-top: 18px;
+}
+.nav-1{
+    color: #EAF2FB;
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.app{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.imgapp{
+    width: 70px;
+    height: 70px;
+}
+
+.column23{    
+    display: flex;
+    flex-direction: column;
+    padding-top: 18px;
+    gap: 15px;
+}
+.column23a{
+    color: #EAF2FB;
+}
+.maintext{
+    color: #EAF2FB;
+    font-size: 36px;
+    font-weight: 400;
+    margin: 0%;
+}
+.column23 a {
+    text-decoration: none;
+}
+.column23 a:hover{
+    text-decoration: underline;
+}
+
+.justtext{
+    color: #EAF2FB;
+    font-size: 28px;
+    font-weight: 200;
+}
+
+
+
+
+
+
+
+/*Подвал*/
+
+footer{
+    display: flex;
+    width: 100%;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    border-top: 1px solid #EAF2FB;
+}
+
+
+.maintextc2f{
+    color: #EAF2FB;
+    font-family: "Bebas Neue";
+    font-size: 20px;
+    font-weight: 400;
+}
+
+
+
